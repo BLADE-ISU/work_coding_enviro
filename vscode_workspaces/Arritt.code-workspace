@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"uri": "vscode-remote://ssh-remote+isu-biomass-server.agron.iastate.edu/home"
+		},
+		{
+			"uri": "vscode-remote://ssh-remote+isu-biomass-server.agron.iastate.edu/work/common"
+		},
+		{
+			"uri": "vscode-remote://ssh-remote+isu-biomass-server.agron.iastate.edu/mnt"
+		}
+	],
+	"remoteAuthority": "ssh-remote+isu-biomass-server.agron.iastate.edu",
+	"settings": {}
+}
